@@ -1,0 +1,18 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.aps
+*.VC.db
+*.VC.opendb
+ipch/
+
+# Build output
+bin/
+obj/
+x64/
+Debug/
+Release/
+
+# Screenshots from --capture
+*.bmp
